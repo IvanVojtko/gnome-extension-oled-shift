@@ -1,6 +1,7 @@
 {
   "name": "OLED Panel Shift",
   "description": "Periodically shifts the top bar contents to reduce OLED burn-in.",
+  "url": "https://github.com/IvanVojtko/gnome-extension-oled-shift",
   "uuid": "oled-shift@local",
   "shell-version": [
     "45",
