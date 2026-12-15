@@ -92,9 +92,9 @@ Set **Shift interval (seconds)** to how often you want the panel contents to mov
 
 ## Release Packaging
 
-This repo includes a GitHub Actions workflow at [.github/workflows/release-package.yml](/home/ivan/MyWork/gnome-extension-oled-shift/.github/workflows/release-package.yml) that automatically builds a zip package and uploads it to the GitHub release assets whenever a release is published.
+This repo includes a GitHub Actions workflow at [.github/workflows/release-package.yml](.github/workflows/release-package.yml) that automatically builds a zip package and uploads it to the GitHub release assets whenever a release is published.
 
-The package is built by [scripts/build-package.sh](/home/ivan/MyWork/gnome-extension-oled-shift/scripts/build-package.sh), which:
+The package is built by [scripts/build-package.sh](scripts/build-package.sh), which:
 
 - copies the extension files into a clean build directory
 - compiles the GSettings schema
